@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/cryptogram",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Cryptogram Generator creates letter substitution cipher puzzles where each letter is replaced with another letter consistently throughout the text.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }
